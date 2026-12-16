@@ -1,0 +1,10 @@
+--------- beginning of main
+12-16 05:48:50.401 27245 27245 D MainActivityLifecycle: onCreate()
+12-16 05:48:50.512 27245 27245 D MainActivityLifecycle: onStart()
+12-16 05:48:50.525 27245 27245 D MainActivityLifecycle: onResume()
+12-16 05:48:51.470 27245 27245 D MainActivityLifecycle: onPause()
+12-16 05:48:51.478 27245 27245 D MainActivityLifecycle: onStop()
+12-16 05:48:54.847 27245 27245 D MainActivityLifecycle: onStart()
+12-16 05:48:54.853 27245 27245 D MainActivityLifecycle: onResume()
+12-16 05:48:54.891 27245 27245 D MainActivityLifecycle: onPause()
+12-16 05:48:54.916 27245 27245 D MainActivityLifecycle: onStop()
